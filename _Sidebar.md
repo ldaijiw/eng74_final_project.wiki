@@ -1,9 +1,10 @@
 # General
 
+1. [[Home|Home]]
+2. [[Introduction|Introduction]]
 
 # Topics
-1. 
-2. [[CI/CD Pipeline|CI/CD-Pipeline]]
-3. [[Configuration Management|Configuration-Management]]
-4. [[Cloud Infrastructure|Cloud-Infrastructure]]
-5. [[Cloud Monitoring|Cloud-Monitoring]]
+1. [[CI/CD Pipeline|CI/CD-Pipeline]]
+2. [[Configuration Management|Configuration-Management]]
+3. [[Cloud Infrastructure|Cloud-Infrastructure]]
+4. [[Cloud Monitoring|Cloud-Monitoring]]
