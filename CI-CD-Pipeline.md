@@ -13,8 +13,7 @@
 **Instructions**
 1. Ensure you have attached a **Webhook** to your GitHub Repository to connect Jenkins to GitHub.
 
-![](img/webhook.PNG)
-
+![webook](img/webhook.PNG)
 
 **New Item -> Freestyle Project**
 - [x] Discard old builds
