@@ -10,3 +10,11 @@ The members of the team include:
 For more about the work of the other teams of the project, check out:
 - [Front End Team](https://github.com/jatkin-wasti/final-project-front-end)
 - [Back End Team](https://github.com/samturton2/Webscraper-FinalProject)
+
+## Contents
+
+1. [Introduction](#Introduction)
+2. [CI/CD Pipeline](#CI/CD-Pipeline)
+3. [Configuration Management](#Configuration-Management)
+4. [Cloud Infrastructure](#Cloud-Infrastructure)
+5. [Cloud Monitoring](#Cloud-Monitoring)
