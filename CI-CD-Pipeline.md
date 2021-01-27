@@ -1,4 +1,4 @@
-# CI CD Pipeline with Jenkins
+## CI CD Pipeline with Jenkins
 - The aim of the CI CD pipeline in this project is to automate the processes of testing as well as the deployment of the application onto the Cloud. The entire pipeline was built by using Jenkins which is a widely used automation server.
 
 - The Jenkins server was configured on a Jenkins Master EC2 instance
