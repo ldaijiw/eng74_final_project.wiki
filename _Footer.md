@@ -1,1 +1,1 @@
-[[Return to contents|Home]]
+[[Return to the homepage|Home]]
